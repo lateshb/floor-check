@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Floor Check: which cleaner is safe for your floor</title>
+<meta name="description" content="Pick your floor and the problem. Get the right bottle, how to use it, and what to keep away. A concept by Team Case Wizards, IIM Lucknow.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10243a;--blue:#004b8d;--deep:#00335f;--yellow:#f7d417;--grout:#c3cbd2;--paper:#fff;--stop:#b3261e;--wash:#eaf1f7}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Anek Devanagari","Noto Sans Devanagari",system-ui,sans-serif;color:var(--ink);background:var(--grout);font-size:17px;line-height:1.42;min-height:100vh}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-align:left}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:-3px;box-shadow:inset 0 0 0 6px var(--deep)}
+.app{max-width:1080px;margin:0 auto;display:grid;gap:5px;padding:5px;min-height:100vh;align-content:start}
+.bar{background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;min-height:54px}
+.bar b{font-stretch:112%;font-weight:700;font-size:20px}
+.bar .lang{display:flex;gap:2px}.bar .lang button{padding:8px 12px;min-height:40px;min-width:44px;color:#fff;text-align:center}
+.bar .lang [aria-pressed=true]{background:var(--yellow);color:var(--ink);font-weight:600}
+h1{font-stretch:88%;font-weight:750;font-size:clamp(34px,8.6vw,58px);line-height:1.03;letter-spacing:-.01em;text-wrap:balance}
+.head{background:var(--paper);padding:26px 18px 22px}
+.head p{margin-top:10px;max-width:52ch}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.t{position:relative;min-height:172px;padding:14px;display:flex;align-items:flex-end;overflow:hidden;background:#e9edf0}
+.t span{position:relative;background:var(--paper);padding:7px 10px 6px;font-weight:600;line-height:1.18;font-size:18px}
+.t small{display:block;font-weight:400;font-size:14.5px;line-height:1.25;margin-top:2px}
+.t svg.tex,.floor svg.tex{position:absolute;inset:0;width:100%;height:100%}
+.t:hover span,.t:focus-visible span{background:var(--yellow)}
+.rows{display:grid;gap:5px}
+.r{background:var(--paper);padding:17px 18px;min-height:62px;font-weight:600;font-size:19px;line-height:1.2;width:100%}
+.r small{display:block;font-weight:400;font-size:15.5px;line-height:1.3;margin-top:3px}
+.r:hover,.r:focus-visible{background:var(--yellow)}
+.back{background:var(--wash);padding:13px 18px;min-height:48px;width:100%;font-weight:500}
+.back:hover{background:#d8e5f0}
+.res{display:grid;gap:5px}
+.floor{position:relative;overflow:hidden;min-height:330px;display:flex;align-items:flex-end;justify-content:center;background:#fff}
+.floor .wall{position:absolute;inset:0 0 38% 0;background:var(--wash)}
+.floor .ground{position:absolute;left:-30%;right:-30%;bottom:0;height:38%;overflow:hidden}
+.floor img{position:relative;height:290px;width:auto;margin-bottom:22px;filter:drop-shadow(0 12px 7px rgba(16,36,58,.32))}
+.say{background:var(--paper);padding:22px 18px}
+.say h1{font-size:clamp(31px,7.6vw,46px)}
+.say p{margin-top:9px;max-width:56ch}
+ol{padding:0;list-style:none;display:grid;gap:5px}
+ol li{background:var(--paper);display:grid;grid-template-columns:52px 1fr;align-items:center;min-height:62px}
+ol li i{font-style:normal;font-weight:700;font-size:26px;align-self:stretch;display:grid;place-items:center;background:var(--wash);color:var(--blue)}
+ol li span{padding:11px 16px}
+.stop{background:var(--stop);color:#fff;padding:18px;font-size:18.5px}
+.stop b{display:block;font-size:22px;line-height:1.15;margin-bottom:5px}
+.next{background:var(--paper);padding:20px 18px}
+.next h2,.kit h2{font-size:23px;line-height:1.15;font-weight:700}
+.next label{display:flex;justify-content:space-between;gap:12px;margin-top:15px;font-weight:500}
+.next output{font-weight:700;white-space:nowrap}
+input[type=range]{width:100%;height:38px;accent-color:var(--blue)}
+.when{margin-top:12px;background:var(--yellow);padding:13px 15px;font-size:19px;font-weight:600;line-height:1.25}
+.kit{background:var(--deep);color:#fff;padding:20px 18px;display:grid;gap:9px}
+.kit .p{font-size:40px;font-weight:750;line-height:1;font-stretch:88%}
+.kit .p s{font-size:21px;font-weight:400;opacity:.85;margin-left:8px}
+.foot{background:var(--paper);padding:15px 18px;font-size:14.5px;line-height:1.4}
+.foot a{color:var(--blue)}
+@media(min-width:760px){
+.app{gap:6px;padding:6px}.head{padding:44px 34px 34px}.grid{grid-template-columns:repeat(4,1fr);gap:6px}.t{min-height:330px}
+.rows{grid-template-columns:1fr 1fr;gap:6px}.r{padding:24px 26px;min-height:96px}
+.res{grid-template-columns:5fr 7fr;gap:6px;align-items:stretch}.floor{min-height:560px;grid-row:1/span 3}.floor img{height:470px;margin-bottom:46px}
+.say,.next,.kit{padding:26px}.wide{grid-column:1/-1}.two{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6px}}
+@media(max-width:759px){.two{display:grid;gap:5px}}
+@media(prefers-reduced-motion:no-preference){.floor img{animation:set .42s cubic-bezier(.2,.9,.3,1)}@keyframes set{from{transform:translateY(-34px)}}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="fv" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .011" numOctaves="3" seed="4"/><feColorMatrix values="0 0 0 0 .84  0 0 0 0 .86  0 0 0 0 .87  .9 0 0 0 -.18"/></filter>
+<filter id="fm" x="0" y="0" width="100%" height="100%"><feTurbulence type="turbulence" baseFrequency=".007 .016" numOctaves="4" seed="11"/><feColorMatrix values="0 0 0 0 .46  0 0 0 0 .49  0 0 0 0 .53  -5.2 0 0 0 .95"/></filter>
+<filter id="fs" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .17  0 0 0 0 .21  0 0 0 0 .25  0 5 0 0 -2.35"/></filter>
+</defs></svg>
+<main class="app" id="app"></main>
+<script>
+const T={en:{
+sub:'By Team Case Wizards, IIM Lucknow',
+q1:'Which floor are you cleaning?',q1s:'The wrong cleaner can leave marks that never come off. Start with the floor.',
+tile:'Tiles',tileS:'Vitrified or ceramic',marble:'Marble',marbleS:'White or coloured, soft shine',stone:'Granite or Kota',stoneS:'Speckled or plain grey-green',unsure:'Not sure',unsureS:'We will keep it safe',
+q2:'What do you want to clean?',
+daily:'Everyday dust and footmarks',haze:'White cement or grout layer',hazeS:'Left behind after tiling work',hard:'White marks from hard water',hardS:'Near taps, bathroom, balcony',old:'Old stains daily mopping leaves',oldS:'Dark joints, kitchen corners',dull:'The shine is gone',
+back:'Change floor',back2:'Change the problem',again:'Check another floor',
+E:'Everyday Tile Cleaner',H:'Heavy Duty Tile Cleaner',M:'Marble Cleaner',
+wE:'It has no acid, so it is safe on every floor, every day.',wH:'It is acidic. Acid breaks down cement and hard-water marks that a mop cannot move.',wM:'It is neutral. It lifts the stain and leaves the stone alone.',
+sE:['Mix in a bucket of water, as marked on the bottle.','Mop. Change the water when it turns grey.','Use it for every mop, fresh batch each time.'],
+sH:['Wear gloves. Open the windows.','Try one hidden corner first and wait 10 minutes.','Apply, leave for the time on the label, scrub.','Rinse twice with plain water.'],
+sM:['Sweep first. Grit scratches marble.','Try one hidden corner first.','Apply on the stain, wipe with a soft cloth.','Rinse and dry. Do not let it sit wet.'],
+xT:'Never mix with bleach or toilet cleaner',xTs:'Acid and bleach together make a harmful gas. Keep the bottle away from children.',
+xM:'Never use Heavy Duty, acid or toilet cleaner here',xMs:'Acid eats into the stone. The dull patch it leaves is damage, not dirt.',
+xU:'Do not use any acid until you know the floor',xUs:'If it is marble, acid will mark it for good. Ask the mason, or call Gresbond on 1800 309 309.',
+xE:'Do not pour it on undiluted',xEs:'Extra cleaner leaves a sticky film that catches dust.',
+dullM:'If the dull patch feels rough, acid has already eaten the stone. A cleaner will not fix that. It needs polishing.',
+hazeM:'A thin layer will lift. For thick cement, call a floor polisher. Do not use acid.',
+refill:'When will you need more?',area:'Floor area',mops:'Mops a week',sq:'sq ft',
+when:(w)=>`3 bottles of Everyday last about ${w} weeks. That is when the reminder goes out.`,
+kit:'Pehli Safai kit',kitS:'2 Heavy Duty 1L for the first clean and 1 Everyday 1L for the weeks after. For homes with a new Kajaria floor.',kitN:'Price with the card that comes with the tile bill.',
+mk:'Marble Home Pack',mkS:'2 Marble Cleaner 500ml and 1 Everyday 1L.',rk:'Refill pack',rkS:'3 Everyday 1L.',
+bill:'Came here from a tile bill?',billS:'See how it opens: tiles, 1,050 sq ft, laid this week',
+foot:'A student concept for the Gresbond Challenger case, built by Team Case Wizards, IIM Lucknow. Not an official Gresbond page, and nothing is sold here. Always follow the bottle label.'
+},hi:{
+sub:'टीम केस विज़ार्ड्स, IIM लखनऊ',
+q1:'आप कौन सा फ़र्श साफ़ कर रहे हैं?',q1s:'ग़लत क्लीनर ऐसे निशान छोड़ता है जो कभी नहीं जाते। पहले फ़र्श चुनिए।',
+tile:'टाइल्स',tileS:'विट्रिफ़ाइड या सिरेमिक',marble:'मार्बल',marbleS:'सफ़ेद या रंगीन, हल्की चमक',stone:'ग्रेनाइट या कोटा',stoneS:'दानेदार या सादा पत्थर',unsure:'पता नहीं',unsureS:'हम सुरक्षित तरीका बताएँगे',
+q2:'क्या साफ़ करना है?',
+daily:'रोज़ की धूल और पैरों के निशान',haze:'सीमेंट या ग्राउट की सफ़ेद परत',hazeS:'टाइल लगने के बाद बची हुई',hard:'खारे पानी के सफ़ेद दाग',hardS:'नल के पास, बाथरूम, बालकनी',old:'पुराने दाग जो पोंछे से नहीं जाते',oldS:'काले जोड़, रसोई के कोने',dull:'चमक चली गई है',
+back:'फ़र्श बदलें',back2:'समस्या बदलें',again:'दूसरा फ़र्श देखें',
+E:'एवरीडे टाइल क्लीनर',H:'हेवी ड्यूटी टाइल क्लीनर',M:'मार्बल क्लीनर',
+wE:'इसमें एसिड नहीं है, इसलिए हर फ़र्श पर रोज़ सुरक्षित है।',wH:'यह एसिड वाला है। एसिड सीमेंट और खारे पानी के दाग तोड़ता है, जो पोंछे से नहीं जाते।',wM:'यह न्यूट्रल है। दाग उठाता है, पत्थर को नुकसान नहीं करता।',
+sE:['बोतल पर लिखी मात्रा एक बाल्टी पानी में मिलाएँ।','पोंछा लगाएँ। पानी गंदा हो तो बदल दें।','हर पोंछे में इस्तेमाल करें, हर बार नया घोल।'],
+sH:['दस्ताने पहनें। खिड़कियाँ खोलें।','पहले एक छिपे कोने पर लगाकर 10 मिनट देखें।','लगाएँ, लेबल पर लिखे समय तक छोड़ें, फिर रगड़ें।','सादे पानी से दो बार धोएँ।'],
+sM:['पहले झाड़ू लगाएँ। रेत मार्बल को खरोंचती है।','पहले एक छिपे कोने पर आज़माएँ।','दाग पर लगाकर मुलायम कपड़े से पोंछें।','धोकर सुखाएँ। गीला न छोड़ें।'],
+xT:'ब्लीच या टॉयलेट क्लीनर के साथ कभी न मिलाएँ',xTs:'एसिड और ब्लीच मिलकर हानिकारक गैस बनाते हैं। बोतल बच्चों से दूर रखें।',
+xM:'यहाँ हेवी ड्यूटी, तेज़ाब या टॉयलेट क्लीनर कभी नहीं',xMs:'एसिड पत्थर को खा जाता है। जो फीका निशान बनता है वह गंदगी नहीं, नुकसान है।',
+xU:'फ़र्श पता होने तक कोई एसिड न लगाएँ',xUs:'अगर मार्बल है तो एसिड का निशान हमेशा रहेगा। मिस्त्री से पूछें या Gresbond को 1800 309 309 पर कॉल करें।',
+xE:'बिना पानी मिलाए न डालें',xEs:'ज़्यादा क्लीनर चिपचिपी परत छोड़ता है जिस पर धूल जमती है।',
+dullM:'अगर फीका हिस्सा छूने में खुरदरा है तो एसिड पत्थर को खा चुका है। क्लीनर से ठीक नहीं होगा, पॉलिश चाहिए।',
+hazeM:'पतली परत हट जाएगी। मोटे सीमेंट के लिए पॉलिश वाले को बुलाएँ। एसिड न लगाएँ।',
+refill:'अगली बोतल कब चाहिए होगी?',area:'फ़र्श का एरिया',mops:'हफ़्ते में कितनी बार पोंछा',sq:'वर्ग फुट',
+when:(w)=>`एवरीडे की 3 बोतलें लगभग ${w} हफ़्ते चलेंगी। तभी याद दिलाया जाएगा।`,
+kit:'पहली सफ़ाई किट',kitS:'पहली सफ़ाई के लिए 2 हेवी ड्यूटी 1L और बाद के लिए 1 एवरीडे 1L। नए कजारिया फ़र्श वाले घरों के लिए।',kitN:'टाइल के बिल के साथ मिलने वाले कार्ड पर यह दाम।',
+mk:'मार्बल होम पैक',mkS:'2 मार्बल क्लीनर 500ml और 1 एवरीडे 1L।',rk:'रीफ़िल पैक',rkS:'3 एवरीडे 1L।',
+bill:'टाइल के बिल से आए हैं?',billS:'देखिए कैसे खुलता है: टाइल्स, 1,050 वर्ग फुट, इसी हफ़्ते लगी',
+foot:'Gresbond Challenger केस के लिए छात्रों का कॉन्सेप्ट, टीम केस विज़ार्ड्स, IIM लखनऊ। यह Gresbond का आधिकारिक पेज नहीं है और यहाँ कुछ नहीं बिकता। हमेशा बोतल का लेबल मानें।'
+}};
+let L='en',floor=null,prob=null,area=1000,mops=7,bill=false;
+const $=document.getElementById('app'),t=k=>T[L][k];
+const tex=f=>({tile:'<svg class="tex" aria-hidden="true"><rect width="100%" height="100%" fill="#f4f5f4"/><rect width="100%" height="100%" filter="url(#fv)"/><rect x="0" y="0" width="58%" height="47%" fill="#d5e3ee" opacity=".75"/><rect x="58%" y="47%" width="42%" height="53%" fill="#d5e3ee" opacity=".55"/><g stroke="#98a8b5" stroke-width="3"><line x1="58%" y1="0" x2="58%" y2="100%"/><line x1="0" y1="47%" x2="100%" y2="47%"/></g></svg>',
+marble:'<svg class="tex" aria-hidden="true"><rect width="100%" height="100%" fill="#f7f6f3"/><rect width="100%" height="100%" filter="url(#fm)"/></svg>',
+stone:'<svg class="tex" aria-hidden="true"><rect width="100%" height="100%" fill="#8d9aa0"/><rect width="100%" height="100%" filter="url(#fs)"/></svg>',
+unsure:'<svg class="tex" aria-hidden="true"><rect width="100%" height="100%" fill="#dfe5ea"/><text x="50%" y="46%" text-anchor="middle" dominant-baseline="middle" font-size="120" font-weight="700" fill="#b9c6d1">?</text></svg>'})[f];
+const probs={tile:['daily','haze','hard','old','dull'],marble:['daily','haze','hard','old','dull'],stone:['daily','haze','hard','old'],unsure:['daily','old','hard']};
+function pick(f,p){
+ if(f==='tile')return p==='daily'?'E':'H';
+ if(f==='unsure'||p==='daily')return 'E';
+ return 'M';}
+function bar(){return `<header class="bar"><div><b>Floor Check</b><div style="font-size:14px">${t('sub')}</div></div><div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="${L==='en'}">English</button><button data-l="hi" aria-pressed="${L==='hi'}">हिंदी</button></div></header>`}
+function foot(){return `<footer class="foot">${t('foot')}</footer>`}
+function draw(top){
+ document.documentElement.lang=L;
+ let h=bar();
+ if(!floor){h+=`<section class="head"><h1 tabindex="-1">${t('q1')}</h1><p>${t('q1s')}</p></section><div class="grid">`+['tile','marble','stone','unsure'].map(f=>`<button class="t" data-f="${f}">${tex(f)}<span>${t(f)}<small>${t(f+'S')}</small></span></button>`).join('')+`</div><button class="r" data-bill="1">${t('bill')}<small>${t('billS')}</small></button>`}
+ else if(!prob){h+=`<button class="back" data-b="1">${t(floor)}. ${t('back')}</button><section class="head"><h1 tabindex="-1">${t('q2')}</h1></section><div class="rows">`+probs[floor].map(p=>`<button class="r" data-p="${p}">${t(p)}${T[L][p+'S']?`<small>${t(p+'S')}</small>`:''}</button>`).join('')+`</div>`}
+ else{const b=pick(floor,prob),img={E:'everyday',H:'heavy',M:'marble'}[b];
+  const x=floor==='unsure'?'xU':floor!=='tile'?'xM':b==='H'?'xT':'xE';
+  const extra=floor==='marble'&&prob==='dull'?t('dullM'):floor!=='tile'&&prob==='haze'?t('hazeM'):'';
+  const k=b==='H'?['kit','kitS','₹599','₹749','kitN']:b==='M'?['mk','mkS','₹749']:['rk','rkS','₹599'];
+  const wk=Math.max(1,Math.round(3000/(40*area/1000*mops)));
+  h+=`<button class="back" data-b="2">${t(floor)}, ${t(prob).toLowerCase()}. ${t('back2')}</button>
+  <div class="res"><div class="floor"><div class="wall"></div><div class="ground">${tex(floor==='unsure'?'tile':floor)}</div><img src="${img}.webp" alt="${t(b)}"></div>
+  <section class="say"><h1 tabindex="-1">${t(b)}</h1><p>${t('w'+b)}</p>${extra?`<p><b>${extra}</b></p>`:''}</section>
+  <section class="stop"><b>${t(x)}</b>${t(x+'s')}</section>
+  <ol>${t('s'+b).map((s,i)=>`<li><i>${i+1}</i><span>${s}</span></li>`).join('')}</ol>
+  <div class="two"><section class="next"><h2>${t('refill')}</h2><label for="a">${t('area')}<output id="ao">${area.toLocaleString('en-IN')} ${t('sq')}</output></label><input type="range" id="a" min="300" max="3000" step="50" value="${area}"><label for="m">${t('mops')}<output id="mo">${mops}</output></label><input type="range" id="m" min="1" max="14" value="${mops}"><p class="when" id="w" aria-live="polite">${t('when')(wk)}</p></section>
+  <section class="kit"><h2>${t(k[0])}</h2><div class="p">${k[2]}${k[3]?`<s>${k[3]}</s>`:''}</div><p>${t(k[1])}</p>${k[4]?`<p>${t(k[4])}</p>`:''}</section></div></div>
+  <button class="back" data-b="1">${t('again')}</button>`}
+ h+=foot();$.innerHTML=h;if(top){scrollTo(0,0);const e=$.querySelector('h1');e&&e.focus({preventScroll:true})}}
+$.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.l){L=d.l;draw();return}
+ if(d.f)floor=d.f;else if(d.bill){floor='tile';prob='haze';area=1050}else if(d.p)prob=d.p;else if(d.b==='1'){floor=prob=null}else if(d.b==='2')prob=null;
+ draw(true)});
+$.addEventListener('input',e=>{if(e.target.id==='a')area=+e.target.value;if(e.target.id==='m')mops=+e.target.value;
+ document.getElementById('ao').textContent=area.toLocaleString('en-IN')+' '+t('sq');document.getElementById('mo').textContent=mops;
+ document.getElementById('w').textContent=t('when')(Math.max(1,Math.round(3000/(40*area/1000*mops))))});
+const q=new URLSearchParams(location.search);if(q.get('lang')==='hi')L='hi';if(q.get('floor')&&probs[q.get('floor')]){floor=q.get('floor');if(probs[floor].includes(q.get('problem')))prob=q.get('problem')}
+draw();
+</script>
+<style>h1:focus{outline:none}</style>
+</body></html>
